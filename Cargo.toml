@@ -1,0 +1,31 @@
+[package]
+name = "rjapi"
+version = "0.0.1"
+edition = "2024"
+description = "A framework-agnostic JSON:API 1.1 implementation for Rust"
+license = "MIT"
+repository = "https://github.com/mohdbk/rjapi"
+homepage = "https://github.com/mohdbk/rjapi"
+documentation = "https://docs.rs/rjapi"
+readme = "README.md"
+keywords = ["jsonapi", "api", "rest", "serialization", "json"]
+categories = ["web-programming", "encoding"]
+authors = ["Mohamed Al Ali"]
+rust-version = "1.85"
+
+[dependencies]
+serde = { version = "1.0.210", features = ["derive"] }
+serde_json = "1.0.128"
+http = "1.1.0"
+
+[dev-dependencies]
+tokio = { version = "1.40.0", features = ["full"] }
+axum = "0.7.5"
+uuid = { version = "1.10.0", features = ["v4", "serde"] }
+
+[features]
+default = []
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
